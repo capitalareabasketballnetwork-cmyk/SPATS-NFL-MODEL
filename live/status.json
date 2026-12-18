@@ -1,9 +1,9 @@
 {
   "model_version": "SPATS_V1",
   "season": 2026,
-  "completed_games": 208,
+  "completed_games": 209,
   "team_profiles": 32,
-  "upcoming_games": 16,
-  "latest_completed_week": 14,
+  "upcoming_games": 15,
+  "latest_completed_week": 15,
   "next_week": 15
 }
